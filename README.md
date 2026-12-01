@@ -16,108 +16,108 @@ TABLE OF CONTENTS
 2. Preoccupation, Awareness, and Meditation
 <br>
 
-3. Meditation in Nature, Natural Rhythms, and Psychological Healing
-   3.1 Returning to the Body's Natural Rhythms
-   3.2 The Practice of Being Present
-   3.3 Extended Periods of Living in Nature
-   3.4 Sleeping Under the Natural Cycle of Day and Night
-   3.5 Nature and Psychological Healing
-   3.6 Solitude, Connection, and the Wider World
-   3.7 Carrying the Experience Back Into Everyday Life
-   3.8 Returning to Reality Through Awareness
+3. Meditation in Nature, Natural Rhythms, and Psychological Healing<br>
+   3.1 Returning to the Body's Natural Rhythms<br>
+   3.2 The Practice of Being Present<br>
+   3.3 Extended Periods of Living in Nature<br>
+   3.4 Sleeping Under the Natural Cycle of Day and Night<br>
+   3.5 Nature and Psychological Healing<br>
+   3.6 Solitude, Connection, and the Wider World<br>
+   3.7 Carrying the Experience Back Into Everyday Life<br>
+   3.8 Returning to Reality Through Awareness<br>
 <br>
 
-4. Labeling
-   4.1 The Breath as a Starting Point
-   4.2 Labeling the World Around You
-   4.3 Counting as Meditation
-   4.4 Changing the Labels
-   4.5 Labeling Thoughts and Emotions
-   4.6 Labeling Actions Before They Happen
-   4.7 Labeling the Future Without Mistaking It for Reality
-   4.8 Labeling as a Method of Redirecting Preoccupation
-   4.9 Developing a Personal Practice
-   4.10 The Relationship Between Labels and Reality
-   4.11 From Naming to Awareness
+4. Labeling<br>
+   4.1 The Breath as a Starting Point<br>
+   4.2 Labeling the World Around You<br>
+   4.3 Counting as Meditation<br>
+   4.4 Changing the Labels<br>
+   4.5 Labeling Thoughts and Emotions<br>
+   4.6 Labeling Actions Before They Happen<br>
+   4.7 Labeling the Future Without Mistaking It for Reality<br>
+   4.8 Labeling as a Method of Redirecting Preoccupation<br>
+   4.9 Developing a Personal Practice<br>
+   4.10 The Relationship Between Labels and Reality<br>
+   4.11 From Naming to Awareness<br>
 <br>
 
-5. The Three States of Consciousness: Desire, Distress, and Detachment
-   5.1 Desire: The Movement Toward Fulfillment
-   5.2 Distress: The Conflict Between Expectation and Reality
-   5.3 Detachment: The Freedom to Observe
-   5.4 The Relationship Between the Three States
-   5.5 Perception and the Experience of Reality
-   5.6 From Reaction to Understanding
-   5.7 The Possibility of Inner Peace
-   5.8 Freedom Through Awareness
+5. The Three States of Consciousness: Desire, Distress, and Detachment<br>
+   5.1 Desire: The Movement Toward Fulfillment<br>
+   5.2 Distress: The Conflict Between Expectation and Reality<br>
+   5.3 Detachment: The Freedom to Observe<br>
+   5.4 The Relationship Between the Three States<br>
+   5.5 Perception and the Experience of Reality<br>
+   5.6 From Reaction to Understanding<br>
+   5.7 The Possibility of Inner Peace<br>
+   5.8 Freedom Through Awareness<br>
 <br>
 
-6. Individual Consciousness and Relational Immortality
-   6.1 The Ghosts of What We Destroy
+6. Individual Consciousness and Relational Immortality<br>
+   6.1 The Ghosts of What We Destroy<br>
 <br>
 
-7. The Carrier Wave of Nature
-   7.1 Signal, Substrate, and Meaning
-   7.2 Resonance and the Recognition of Meaning
-   7.3 The Pattern Beneath Living Systems
-   7.4 Belief as a Technology of Consciousness
-   7.5 Sigils
-   7.6 The Digital Carrier Wave
-   7.7 The Noosphere and Collective Thought
-   7.8 The Astrology Cipher: Translating Language into Symbol
-   7.9 The Mirror of the Wire
+7. The Carrier Wave of Nature<br>
+   7.1 Signal, Substrate, and Meaning<br>
+   7.2 Resonance and the Recognition of Meaning<br>
+   7.3 The Pattern Beneath Living Systems<br>
+   7.4 Belief as a Technology of Consciousness<br>
+   7.5 Sigils<br>
+   7.6 The Digital Carrier Wave<br>
+   7.7 The Noosphere and Collective Thought<br>
+   7.8 The Astrology Cipher: Translating Language into Symbol<br>
+   7.9 The Mirror of the Wire<br>
 <br>
 
-8. The Twelve Signs of Human Experience
+8. The Twelve Signs of Human Experience<br>
 <br>
 
-9. The Twelve Spheres
-   9.1 Control
-   9.2 Transformation
-   9.3 Understanding
-   9.4 Revelation
-   9.5 Feeling
-   9.6 Influence
-   9.7 Penetration
-   9.8 Travel
-   9.9 Production
-   9.10 Restoration
-   9.11 Vanishing
-   9.12 Destruction
-   9.13 Bringing Astrology and Tarot Together
-   9.14 Implications for the Practitioner
+9. The Twelve Spheres<br>
+   9.1 Control<br>
+   9.2 Transformation<br>
+   9.3 Understanding<br>
+   9.4 Revelation<br>
+   9.5 Feeling<br>
+   9.6 Influence<br>
+   9.7 Penetration<br>
+   9.8 Travel<br>
+   9.9 Production<br>
+   9.10 Restoration<br>
+   9.11 Vanishing<br>
+   9.12 Destruction<br>
+   9.13 Bringing Astrology and Tarot Together<br>
+   9.14 Implications for the Practitioner<br>
 <br>
 
-10. The World as an Ongoing Transmission
+10. The World as an Ongoing Transmission<br>
 <br>
 
-11. The Mathematical Universe
-    11.1 The Letter-Number Experiment
-    11.2 The Letter-Value Table
-    11.3 When Letter Values Match Conventional Numbers
-    11.4 TWO and Its Second Numerical Interpretation
-    11.5 One Result, Different Expressions
-    11.6 Can a Number Have More Than One Value?
-    11.7 What the Experiment Reveals About Representation
-    11.8 From Symbolic Systems to Reality
-    11.9 The Significance of Multiple Numerical Interpretations
+11. The Mathematical Universe<br>
+    11.1 The Letter-Number Experiment<br>
+    11.2 The Letter-Value Table<br>
+    11.3 When Letter Values Match Conventional Numbers<br>
+    11.4 TWO and Its Second Numerical Interpretation<br>
+    11.5 One Result, Different Expressions<br>
+    11.6 Can a Number Have More Than One Value?<br>
+    11.7 What the Experiment Reveals About Representation<br>
+    11.8 From Symbolic Systems to Reality<br>
+    11.9 The Significance of Multiple Numerical Interpretations<br>
 <br>
 
-12. Anarchy and Philosophy: A Means of Changing the World
+12. Anarchy and Philosophy: A Means of Changing the World<br>
 <br>
 
-13. Justice: Rethinking the Legal System
-    13.1 The Purpose of Law
-    13.2 Justice Is Not the Same as Punishment
-    13.3 The Problem With Prisons
-    13.4 Accountability Without Revenge
-    13.5 The Rights and Needs of Victims
-    13.6 Preventing Harm Before It Happens
-    13.7 Due Process and Protection From Arbitrary Power
-    13.8 Justice Without Domination
+13. Justice: Rethinking the Legal System<br>
+    13.1 The Purpose of Law<br>
+    13.2 Justice Is Not the Same as Punishment<br>
+    13.3 The Problem With Prisons<br>
+    13.4 Accountability Without Revenge<br>
+    13.5 The Rights and Needs of Victims<br>
+    13.6 Preventing Harm Before It Happens<br>
+    13.7 Due Process and Protection From Arbitrary Power<br>
+    13.8 Justice Without Domination<br>
 <br>
 
-14. Conclusion: Changing the World We Have Created
+14. Conclusion: Changing the World We Have Created<br>
 
 <br>
 
