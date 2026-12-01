@@ -17,6 +17,7 @@ TABLE OF CONTENTS
 <br>
 
 3. Meditation in Nature, Natural Rhythms, and Psychological Healing<br>
+
    3.1 Returning to the Body's Natural Rhythms<br>
    3.2 The Practice of Being Present<br>
    3.3 Extended Periods of Living in Nature<br>
@@ -28,6 +29,7 @@ TABLE OF CONTENTS
 <br>
 
 4. Labeling<br>
+
    4.1 The Breath as a Starting Point<br>
    4.2 Labeling the World Around You<br>
    4.3 Counting as Meditation<br>
@@ -42,6 +44,7 @@ TABLE OF CONTENTS
 <br>
 
 5. The Three States of Consciousness: Desire, Distress, and Detachment<br>
+
    5.1 Desire: The Movement Toward Fulfillment<br>
    5.2 Distress: The Conflict Between Expectation and Reality<br>
    5.3 Detachment: The Freedom to Observe<br>
@@ -53,10 +56,12 @@ TABLE OF CONTENTS
 <br>
 
 6. Individual Consciousness and Relational Immortality<br>
+
    6.1 The Ghosts of What We Destroy<br>
 <br>
 
 7. The Carrier Wave of Nature<br>
+
    7.1 Signal, Substrate, and Meaning<br>
    7.2 Resonance and the Recognition of Meaning<br>
    7.3 The Pattern Beneath Living Systems<br>
@@ -69,7 +74,6 @@ TABLE OF CONTENTS
 <br>
 
 8. The Twelve Signs of Human Experience<br>
-<br>
 
 9. The Twelve Spheres<br>
    9.1 Control<br>
@@ -89,9 +93,9 @@ TABLE OF CONTENTS
 <br>
 
 10. The World as an Ongoing Transmission<br>
-<br>
 
 11. The Mathematical Universe<br>
+
     11.1 The Letter-Number Experiment<br>
     11.2 The Letter-Value Table<br>
     11.3 When Letter Values Match Conventional Numbers<br>
@@ -104,9 +108,9 @@ TABLE OF CONTENTS
 <br>
 
 12. Anarchy and Philosophy: A Means of Changing the World<br>
-<br>
 
 13. Justice: Rethinking the Legal System<br>
+
     13.1 The Purpose of Law<br>
     13.2 Justice Is Not the Same as Punishment<br>
     13.3 The Problem With Prisons<br>
