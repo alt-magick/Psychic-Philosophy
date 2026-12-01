@@ -11,10 +11,8 @@ By Corey White
 TABLE OF CONTENTS
 
 1. Perceiver, Perspective, and Perception
-<br>
 
 2. Preoccupation, Awareness, and Meditation
-<br>
 
 3. Meditation in Nature, Natural Rhythms, and Psychological Healing<br>
 
@@ -26,7 +24,6 @@ TABLE OF CONTENTS
    3.6 Solitude, Connection, and the Wider World<br>
    3.7 Carrying the Experience Back Into Everyday Life<br>
    3.8 Returning to Reality Through Awareness<br>
-<br>
 
 4. Labeling<br>
 
@@ -41,7 +38,6 @@ TABLE OF CONTENTS
    4.9 Developing a Personal Practice<br>
    4.10 The Relationship Between Labels and Reality<br>
    4.11 From Naming to Awareness<br>
-<br>
 
 5. The Three States of Consciousness: Desire, Distress, and Detachment<br>
 
@@ -53,12 +49,10 @@ TABLE OF CONTENTS
    5.6 From Reaction to Understanding<br>
    5.7 The Possibility of Inner Peace<br>
    5.8 Freedom Through Awareness<br>
-<br>
 
 6. Individual Consciousness and Relational Immortality<br>
 
    6.1 The Ghosts of What We Destroy<br>
-<br>
 
 7. The Carrier Wave of Nature<br>
 
@@ -71,7 +65,6 @@ TABLE OF CONTENTS
    7.7 The Noosphere and Collective Thought<br>
    7.8 The Astrology Cipher: Translating Language into Symbol<br>
    7.9 The Mirror of the Wire<br>
-<br>
 
 8. The Twelve Signs of Human Experience<br>
 
@@ -90,7 +83,6 @@ TABLE OF CONTENTS
    9.12 Destruction<br>
    9.13 Bringing Astrology and Tarot Together<br>
    9.14 Implications for the Practitioner<br>
-<br>
 
 10. The World as an Ongoing Transmission<br>
 
@@ -105,7 +97,6 @@ TABLE OF CONTENTS
     11.7 What the Experiment Reveals About Representation<br>
     11.8 From Symbolic Systems to Reality<br>
     11.9 The Significance of Multiple Numerical Interpretations<br>
-<br>
 
 12. Anarchy and Philosophy: A Means of Changing the World<br>
 
@@ -119,7 +110,6 @@ TABLE OF CONTENTS
     13.6 Preventing Harm Before It Happens<br>
     13.7 Due Process and Protection From Arbitrary Power<br>
     13.8 Justice Without Domination<br>
-<br>
 
 14. Conclusion: Changing the World We Have Created<br>
 
