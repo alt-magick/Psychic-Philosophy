@@ -1532,7 +1532,7 @@ Five levels of Destruction
 
 The progression moves from recognizing a perceived threat to the ultimate expression of destructive force. It is not a recommendation to harm others. Rather, it makes explicit the moral questions that arise whenever power is imagined as a means of imposing one's will upon reality. The capacity to end something must be accompanied by the judgment to understand what that ending would mean.
 
-Bringing Astrology and Tarot Together
+9.13 Bringing Astrology and Tarot Together
 
 The astrological and Tarot correspondences give each Sphere two overlapping symbolic dimensions. Zodiac signs and planets suggest temperaments, forces, and recurring patterns. The Major Arcana present archetypal images through which those themes can be explored as choices, struggles, and transformations.
 
@@ -1544,7 +1544,7 @@ The twelve Spheres are most useful when treated as a map of possible relationshi
 
 The map does not contain the whole of reality. Its value lies in helping the practitioner examine aspects of experience that might otherwise remain indistinct.
 
-Implications for the Practitioner
+9.14 Implications for the Practitioner
 
 The carrier-wave model brings together several themes developed throughout this work. Natural systems exchange signals. Human beings transform experience into symbols. Belief influences attention and action. Digital technologies allow representations to travel across distances and generations.
 
